@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js05- </title>
+</head>
+<body>
+    <h1>front-end 19/09/2025</h1>
+    <div id="saida"></div>
+    <script>
+        let saida = document.getElementById("saida")
+        let calc;
+        let num1 = parseFloat(prompt("Digite o primeiro número:"));
+        let num2 = parseFloat(prompt("Digite o segundo número:"));
+        calc=num1+num2;
+        saida.innerHTML= "<br>num1: "+num1;
+        saida.innerHTML+="<br>num2: "+num2;
+       saida.innerHTML+="<br>Cálculo: "+calc;
+        saida.innerHTML+="<br>Soma: "+(num1+num2);
+        saida.innerHTML+="<br>subtração: "+(num1-num2);
+        saida.innerHTML+="<br>Multiplicação: "+(num1*num2);
+        saida.innerHTML+="<br>Divisão: "+(num1/num2);
+        saida.innerHTML+="<br>Resto: "+(num1%num2);
+        saida.innerHTML+="<br>Expo: "+(num1**num2);
+        
+    </script>
+</body>
+</html>
